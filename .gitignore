@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Node
+node_modules/
+dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Django
+*.sqlite3
+media/
+
+# Data
+data/raw/
+data/processed/
+# Keep models if you want to version them, but usually large files are ignored.
+# For this demo, we might want to keep the model if it's small enough, but let's ignore it to be safe.
+data/models/*.pkl
+!data/models/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+.DS_Store
